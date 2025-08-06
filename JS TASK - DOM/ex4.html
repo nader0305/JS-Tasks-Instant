@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis
+      adipisci officia, accusamus cumque, vitae distinctio nobis quia qui
+      voluptatum voluptates nostrum voluptas ipsa sunt dignissimos placeat
+      aliquid ipsum. Earum, ad!
+    </div>
+    <button id="btn">Click</button>
+    <script>
+      const btn = document.getElementById("btn");
+      const div = document.querySelector("div");
+      btn.addEventListener("click", () => {
+        div.style.border = "1px solid black";
+      });
+    </script>
+  </body>
+</html>
